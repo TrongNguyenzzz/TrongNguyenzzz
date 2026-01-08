@@ -1,8 +1,12 @@
 Hi there, I'm Trong Nguyen
 
-- 👋 Hi, I’m a recent graduate at the University of Arizona
-- 👀 I’m interested in coding, software engineering and data science
+- 👋 Hi, I'm a recent graduate at the University of Arizona
+- 👀 I'm interested in coding, software engineering and data science
 - 📫 If you want to know more about me, please visit my website.
+
+## Author
+
+trongngn
 
 <!---
 TrongNguyenzzz/TrongNguyenzzz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
