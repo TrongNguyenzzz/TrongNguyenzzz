@@ -4,6 +4,10 @@ Hi there, I'm Trong Nguyen
 - 👀 I’m interested in coding, software engineering and data science
 - 📫 If you want to know more about me, please visit my website.
 
+## Authors
+
+- trongngn_2
+
 <!---
 TrongNguyenzzz/TrongNguyenzzz is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
